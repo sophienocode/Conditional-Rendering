@@ -9,6 +9,7 @@ components or content based on specific coditions. This enables us to create mor
 
 */
 
+import Cart from "./components/Cart"
 import Password from "./components/Password"
 
 
@@ -18,12 +19,20 @@ function App() {
 
   return (
     <>
+      {/*
       <Password 
-      isValid={false}
+       isValid={false}
+       /> 
 
-      /> 
+      */}
+
+      {/*
+      <Cart />
+      */}
+
+      
     </>
   )
 }
 
-export default App
+export default App;
