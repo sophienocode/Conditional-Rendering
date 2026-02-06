@@ -10,6 +10,7 @@ components or content based on specific coditions. This enables us to create mor
 */
 
 import Cart from "./components/Cart"
+import Greeting from "./components/Greeting";
 import Password from "./components/Password"
 import UserStatus from "./components/UserStatus";
 import Weather from "./components/Weather";
@@ -34,17 +35,23 @@ function App() {
 
       {
         /*
-        <Weather 
+      <Weather 
         temperature={46}
       />
         */
       }
 
+      {
+        /*
       <UserStatus 
-      loggedIn={true}
-      isAdmin={false}
+        loggedIn={true}
+        isAdmin={false}
 
       />
+        */
+      }
+      <Greeting timeOfDay={14} />
+
 
     </>
   )
