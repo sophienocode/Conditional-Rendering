@@ -7,13 +7,24 @@ const InvalidPassword = () =>
 export default function 
 Password({isValid}) {
 
+    {/*
     if(isValid) {
 
-        return <ValidPassword />  
+    return <ValidPassword />  
     }
 
 
-    return <InvalidPassword  />
+    return <InvalidPassword  />    
+    */}
+
+    {/*
+    👉 Se isValid for true, retorna <ValidPassword />
+    👉 Se isValid for false, retorna <InvalidPassword />
+
+    */}
+
+    return isValid ? <ValidPassword /> :
+    <InvalidPassword />
 
     
 

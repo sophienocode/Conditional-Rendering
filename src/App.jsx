@@ -19,7 +19,7 @@ function App() {
   return (
     <>
       <Password 
-      isValid={true}
+      isValid={false}
 
       /> 
     </>
