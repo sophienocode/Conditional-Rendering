@@ -11,6 +11,7 @@ components or content based on specific coditions. This enables us to create mor
 
 import Cart from "./components/Cart"
 import Password from "./components/Password"
+import UserStatus from "./components/UserStatus";
 import Weather from "./components/Weather";
 
 
@@ -31,8 +32,18 @@ function App() {
       <Cart />
       */}
 
-      <Weather 
-      temperature={46}
+      {
+        /*
+        <Weather 
+        temperature={46}
+      />
+        */
+      }
+
+      <UserStatus 
+      loggedIn={true}
+      isAdmin={false}
+
       />
 
     </>
