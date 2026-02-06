@@ -41,16 +41,19 @@ function App() {
         */
       }
 
-      {
-        /*
+      
       <UserStatus 
         loggedIn={true}
-        isAdmin={false}
+        isAdmin={true}
 
       />
+      
+      
+      {
+        /*
+        <Greeting timeOfDay={14} />
         */
       }
-      <Greeting timeOfDay={14} />
 
 
     </>
